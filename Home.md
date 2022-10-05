@@ -1,0 +1,43 @@
+Welcome to the Krabi wiki!
+
+# Mise en place de l'environnement ROS
+
+
+
+
+# Todo list
+
+## Long terme
+- [x] Capteur de vide 
+- [ ] Orientation plus punchy 
+- [ ] Augmenter la vitesse 
+- [ ] Modélisation du bras 
+- [x] Loc lidar 
+- [ ] Refaire PCB servo [WIP] 
+- [ ] 3D du robot 
+- [ ] Image jetson Goldorak https://github.com/jetsonhacks/installROS 
+- [ ] Détection d'Aruco par le robot 
+
+## Court terme
+
+### Asserv 
+- [ ] Zygler-Nichols en lin/rot 
+  - [ ] Vérifier stabilité 
+  - [ ] Checker la réponse à des ordres de main_strat 
+- [ ] Fiabiliser déplacement 
+- [x] Odom_lighter 
+   - X, Y, Rz, Vx, Wz, header 
+   - current_left, current_right => à part ? 
+- [ ] Debug encoder read 
+
+### Code 
+- [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
+- [ ] Rotation 90° terrain 
+- [ ] position de départ unifié (un seul fichier de conf) 
+- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques 
+
+### Méca 
+- [ ] Actionneur basique (déplacer un gateau) 
+
+### Elec 
+- [ ] Refaire la carte servo/actionneurs/écran 
