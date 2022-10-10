@@ -9,4 +9,5 @@ alias generate_stm32="compile_robot && cd ~/Documents/Code/stm32/TestEncoder && 
 
 alias generate_arduino="compile_robot && cd ~/Documents/Code/Arduino/libraries/ && rm -fr ros_lib && rosrun rosserial_arduino make_libraries.py ."
 
-alias simulate_robot="krabi && roslaunch krabi_bringup kraboss.launch"```
+alias simulate_robot="krabi && roslaunch krabi_bringup kraboss.launch"
+```
