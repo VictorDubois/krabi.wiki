@@ -5,6 +5,9 @@ Contrôle deux moteurs DC, avec lecture du courant, et opto-isolation. Compatibl
 
 Réalisée sur Eagle PCB.
 
+Pilotée par un [STM32F303RE (firmware ici)](https://github.com/VictorDubois/Motor-board-STM32-rosserial)
+Communication : grâce à [rosserial STM32](https://github.com/yoneken/rosserial_stm32), la carte est vue comme un node ROS. Cf [generate_stm32](https://github.com/VictorDubois/krabi/wiki/Commandes-utiles)
+
 État : V2, fiable, une seule reprise : une pull (down?) sur "brake", pour éviter que le robot ne se déplace si le microcontrôleur n'est pas bien initialisé/alimenté.
 
 # [Carte actionneurs/divers](https://github.com/VictorDubois/Actuators-board)
@@ -15,5 +18,8 @@ Contrôle:
 - un LCD via I2C
 
 Réalisée avec KiCad 6
+
+Pilotée par un [arduino Mega (firmware ici)](https://code.electrolab.fr/Victor/rosserial-varspeedservos)
+Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte est vue comme un node ROS. Cf [generate_arduino](https://github.com/VictorDubois/krabi/wiki/Commandes-utiles)
 
 État : V1, pas mal bidouillée/retouchée pour la rendre fonctionnelle. Le contrôle des DC/DC via PMOS ne marche pas (ils sont toujours alimentés). L'I2C n'est pas très fiable : il arrive que l'écran glitch. V2 souhaitée.
