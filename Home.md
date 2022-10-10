@@ -32,7 +32,11 @@ Welcome to the Krabi wiki!
 - [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques 
 
 ### Méca 
-- [ ] Actionneur basique (déplacer un gateau) 
+- [ ] Actionneur basique (déplacer un gateau)
+- [ ] Deuxième base roulante
+  - [ ] Support de codeurs
+  - [ ] Bloc moteur
+  - [ ] Plaque modulaire ?
 
 ### Elec 
 - [ ] Refaire la carte servo/actionneurs/écran 
