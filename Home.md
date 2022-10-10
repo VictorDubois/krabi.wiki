@@ -1,10 +1,5 @@
 Welcome to the Krabi wiki!
 
-# Mise en place de l'environnement ROS
-
-
-
-
 # Todo list
 
 ## Long terme
