@@ -11,11 +11,12 @@ On a une paire de moteur Maxon similaire aux actuels disponible, donc on restera
 ## Matériel de l'ancienne
 - [Roue pour codeur](http://www.robotshop.com/eu/fr/roue-aluminium-68mm.html)
 - [Moyeu](http://www.robotshop.com/eu/fr/moyeu-aluminium-6mm.html)
-- [Roue de propulsion](http://www.robotshop.com/eu/fr/rb-ban-91-roue-orange.html)
+- [Roue de propulsion](http://www.robotshop.com/eu/fr/rb-ban-91-roue-orange.html) [fabricant](https://banebots.com/wheels/t40-wheels-hubs/)
 - [Axes pour les roues de propulsion](https://fr.aliexpress.com/item/Free-Shipping-4pcs-linear-shaft-6mm-200mm-long-harden-linear-rod-round-shaft-chrome-plated-for/32357896581.html?spm=2114.06010108.3.153.wGMIet&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10056_10068_10055_10054_10069_10059_10078_10079_10073_10017_10080_10070_10082_10081_421_420_10060_10061_10052_10062_10053_10050_10051,searchweb201603_1&btsid=fd4ae299-c00d-4dd0-b6cb-1ced365a86b7)
 - [Palier pour l'axe des roues motrices](http://www.gotronic.fr/art-palier-a-roulements-axe-6mm-11799.htm)
 - [Bille folle](http://ssl.rs-particuliers.com/WebCatalog/Bille_porteuse_ALWAYSE_19mm__tige-687635.aspx)
 - [Courroie](http://www.ebay.com/itm/252551495403?var=551458827928) [roue dentée 3mm](http://www.ebay.com/itm/182267071595) [roue dentée 6mm](http://www.ebay.com/itm/321861479793) (les liens sont morts, je crois que c'étaient des courroies GT2)
+- [Colliers pour l'axe moteur](http://ssl.rs-particuliers.com/WebCatalog/Collier_Huco__6mm__Une_piece-6918042.aspx)
 
 ## Matériel envisagé pour la nouvelle
 ### Moteurs
@@ -33,3 +34,9 @@ Les courroies actuelles sautent parfois des pas, lorsqu'on pousse les moteurs da
 
 ### Billes folles
 La fixation actuelle est nulle. Si on pouvait trouver des billes folles plus petites, ce serait pas mal.
+
+### Colliers d'axe moteur
+Ils ne servent à rien apparemment. Et au lab on a de quoi installer des circlips
+
+### Roues de propulsion
+Les roues actuelles ne sont pas limitantes pour l'instant. Il faut voir de quel diamètre on a besoin.
