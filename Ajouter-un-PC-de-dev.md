@@ -1,4 +1,7 @@
-Récupérer la VM: (me contacter)
+Récupérer la VM: (me contacter). Tout y est déjà configuré !
+
+![image](https://user-images.githubusercontent.com/17141830/196029116-e638dd5f-98b4-4506-9f47-9417c2dbc232.png)
+
 
 Pour accéder au robot, il faut :
 - modifier le .bashrc pour indiquer l'IP du PC
