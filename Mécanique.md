@@ -6,7 +6,11 @@
 
 On voudrait faire une deuxième base roulante. L'actuelle date de la coupe 2017 (merci Cyril !). ça permettrait notamment de passer sur une base en métal.
 
-On a une paire de moteur Maxon similaire aux actuels disponible, donc on resterait sur un concept assez similaire : 4 roues alignées, deux pour la propulsion à l'intérieur, deux pour l'odométrie à l'extérieur. Et les moteurs de part à d'autre, entrainant les roues motrices par courroies (les moteurs sont beaucoup trop longs pour du direct drive).
+On a une paire de moteur Maxon similaire aux actuels disponible, donc on resterait sur un concept assez similaire : 4 roues alignées, deux pour la propulsion à l'intérieur, deux pour l'odométrie à l'extérieur. Et les moteurs de part à d'autre, entraînant les roues motrices par courroies (les moteurs sont beaucoup trop longs pour du direct drive). Les roues codeuses doivent être en contact avec le sol en permanence, donc elles doivent pouvoir descendre par rapport à la plaque, soit par un pivot (comme actuellement), soit par une liaison glissière.
+
+Critères d'optimisation :
+- Plus les roues sont écartées, mieux c'est (surtout les roues codeuses)
+- Plus la base roulante est compacte, mieux c'est. Ça permet d'optimiser le reste au règlement de l'année.
 
 ## Matériel de l'ancienne
 - [Roue pour codeur](http://www.robotshop.com/eu/fr/roue-aluminium-68mm.html)
@@ -40,3 +44,9 @@ Ils ne servent à rien apparemment. Et au lab on a de quoi installer des circlip
 
 ### Roues de propulsion
 Les roues actuelles ne sont pas limitantes pour l'instant. Il faut voir de quel diamètre on a besoin.
+
+### Protection des roues codeuses
+Il faut que les roues codeuses soient protégées. Par exemple en ayant une bordure de la plaque de base qui les entoure.
+
+### Roulements dans les coins
+Pour éviter que le robot ne se coince, il faut que tous les coins de la base roulante soient munis de roulements. Donc par exemple un trou fileté dans la plaque.
