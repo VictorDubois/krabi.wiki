@@ -1,6 +1,13 @@
+# Architecture
+
+![schema_robot drawio](https://user-images.githubusercontent.com/17141830/198833736-3d40951a-4bb4-438b-9a2d-9a6d8c23c8a2.svg)
+Le .svg est téléchargeable est modifiable en tant de schéma sur https://app.diagrams.net
+
+# PCBs maison
+
 Le robot comporte deux carte elec maison.
 
-# [Carte de contrôle moteur](https://github.com/VictorDubois/MotorBoard)
+## [Carte de contrôle moteur](https://github.com/VictorDubois/MotorBoard)
 Contrôle deux moteurs DC, avec lecture du courant, et opto-isolation. Compatible Arduino Leonardo, Arduino Mega, et STM32F303RE
 
 Réalisée sur Eagle PCB.
@@ -10,7 +17,7 @@ Communication : grâce à [rosserial STM32](https://github.com/yoneken/rosserial
 
 État : V2, fiable, une seule reprise : une pull (down?) sur "brake", pour éviter que le robot ne se déplace si le microcontrôleur n'est pas bien initialisé/alimenté.
 
-# [Carte actionneurs/divers](https://github.com/VictorDubois/Actuators-board)
+## [Carte actionneurs/divers](https://github.com/VictorDubois/Actuators-board)
 Contrôle:
 - des servomoteurs (avec DC/DC)
 - 4 transistors de puissance (pour l'instant utilisés pour des pompes à vide/électrovannes)
