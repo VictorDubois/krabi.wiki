@@ -10,7 +10,7 @@ Welcome to the Krabi wiki!
 - [x] Loc lidar 
 - [ ] Refaire PCB servo [WIP] 
 - [ ] 3D du robot 
-- [ ] Image jetson Goldorak https://github.com/jetsonhacks/installROS 
+- [ ] Image jetson https://github.com/jetsonhacks/installROS 
 - [ ] Détection d'Aruco par le robot 
 
 ## Court terme
@@ -23,11 +23,11 @@ Welcome to the Krabi wiki!
 - [x] Odom_lighter 
    - X, Y, Rz, Vx, Wz, header 
    - current_left, current_right => à part ? 
-- [ ] Debug encoder read 
+- [x] Debug encoder read 
 
 ### Code 
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
-- [ ] Rotation 90° terrain 
+- [x] Rotation 90° terrain 
 - [ ] position de départ unifié (un seul fichier de conf) 
 - [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques 
 
