@@ -28,8 +28,8 @@ Welcome to the Krabi wiki!
 ### Code 
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
 - [x] Rotation 90° terrain 
-- [ ] position de départ unifié (un seul fichier de conf) 
-- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques 
+- [x] position de départ unifié (un seul fichier de conf)
+- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets tester)
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
