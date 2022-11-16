@@ -24,6 +24,7 @@ Welcome to the Krabi wiki!
    - X, Y, Rz, Vx, Wz, header 
    - current_left, current_right => à part ? 
 - [x] Debug encoder read 
+- [ ] Really debug encoder read 
 
 ### Code 
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
