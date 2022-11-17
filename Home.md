@@ -30,7 +30,8 @@ Welcome to the Krabi wiki!
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
 - [x] Rotation 90° terrain 
 - [x] position de départ unifié (un seul fichier de conf)
-- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets tester)
+- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets à tester)
+- [ ] Limiter la vitesse linéaire avant la vitesse angulaire
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
