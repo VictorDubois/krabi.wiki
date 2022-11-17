@@ -31,7 +31,7 @@ Welcome to the Krabi wiki!
 - [x] Rotation 90° terrain 
 - [x] position de départ unifié (un seul fichier de conf)
 - [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets à tester)
-- [ ] Limiter la vitesse linéaire avant la vitesse angulaire
+- [ ] Limiter la vitesse linéaire avant la vitesse angulaire (dev, à tester)
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
