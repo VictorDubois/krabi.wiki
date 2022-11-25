@@ -12,6 +12,8 @@ Welcome to the Krabi wiki!
 - [ ] 3D du robot 
 - [ ] Image jetson https://github.com/jetsonhacks/installROS 
 - [ ] Détection d'Aruco par le robot 
+- [ ] Prise en compte des autres robots dans la strat dijkstra
+- [ ] Réactiver le contournement d'adversaire
 
 ## Court terme
 
@@ -35,10 +37,10 @@ Welcome to the Krabi wiki!
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
-- [ ] Deuxième base roulante
+- [ ] Deuxième base roulante (@pixi)
   - [ ] Support de codeurs
   - [ ] Bloc moteur
   - [ ] Plaque modulaire ?
 
 ### Elec 
-- [ ] Refaire la carte servo/actionneurs/écran 
+- [ ] Refaire la carte servo/actionneurs/écran (@Alexander?)
