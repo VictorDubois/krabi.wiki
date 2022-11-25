@@ -4,7 +4,7 @@ Welcome to the Krabi wiki!
 
 ## Long terme
 - [x] Capteur de vide 
-- [ ] Orientation plus punchy 
+- [x] Orientation plus punchy 
 - [ ] Augmenter la vitesse 
 - [ ] Modélisation du bras 
 - [x] Loc lidar 
@@ -16,9 +16,9 @@ Welcome to the Krabi wiki!
 ## Court terme
 
 ### Asserv 
-- [ ] Zygler-Nichols en lin/rot 
-  - [ ] Vérifier stabilité 
-  - [ ] Checker la réponse à des ordres de main_strat 
+- [x] Zygler-Nichols en lin/rot 
+  - [x] Vérifier stabilité 
+  - [x] Checker la réponse à des ordres de main_strat 
 - [ ] Fiabiliser déplacement 
 - [x] Odom_lighter 
    - X, Y, Rz, Vx, Wz, header 
