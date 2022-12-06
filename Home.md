@@ -9,7 +9,7 @@ Welcome to the Krabi wiki!
 - [ ] Modélisation du bras 
 - [x] Loc lidar 
   - [ ] Résoudre le bug de symétrie centrale
-- [ ] EKF
+- [ ] [EKF for localisation](http://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
 - [ ] IMU ?
 - [ ] Refaire PCB servo [WIP] 
 - [ ] 3D du robot 
