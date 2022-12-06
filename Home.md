@@ -8,12 +8,16 @@ Welcome to the Krabi wiki!
 - [ ] Augmenter la vitesse 
 - [ ] Modélisation du bras 
 - [x] Loc lidar 
+  - [ ] Résoudre le bug de symétrie centrale
+- [ ] EKF
+- [ ] IMU ?
 - [ ] Refaire PCB servo [WIP] 
 - [ ] 3D du robot 
 - [ ] Image jetson https://github.com/jetsonhacks/installROS 
 - [ ] Détection d'Aruco par le robot 
 - [ ] Prise en compte des autres robots dans la strat dijkstra
 - [ ] Réactiver le contournement d'adversaire
+
 
 ## Court terme
 
@@ -33,7 +37,8 @@ Welcome to the Krabi wiki!
 - [x] Rotation 90° terrain 
 - [x] position de départ unifié (un seul fichier de conf)
 - [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets à tester)
-- [X] Limiter la vitesse linéaire avant la vitesse angulaire (dev, à tester)
+- [X] Limiter la vitesse linéaire avant la vitesse angulaire
+- [X] Limiter l'accélération linéaire avant l'accélération angulaire
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
