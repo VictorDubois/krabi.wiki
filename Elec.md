@@ -45,3 +45,4 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 - Compatibilité STM32 si possible
 - I2C pour le LCD à shilder/isoler/découpler
 - Connecteur 12V à corriger (mettre en bord de carte)
+- Corriger l'empreinte des zener
