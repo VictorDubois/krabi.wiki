@@ -34,3 +34,13 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 - L'I2C n'est pas très fiable : il arrive que l'écran glitch. Potentiellement dû à la piste 5V trop étroite et sans condensateur ?
 - Besoin d'ajouter des condensateurs sur les alim de servo
 - Ajouter des voies de servomoteurs (certaines ont été mobilisées comme emplacement de condensateur)
+
+### V2
+- Plus de servos (12 servos au lieu de 8)
+- Coupure des servos via un transistor entre la masse du servo et la masse commune (principe validé sur les servos utilisés)
+- Plus de pompes à vide (4 au lieu de 2)
+- Refactoring du schéma
+- Format Arduino Mega au lieu du Arduino Uno
+- Compatibilité STM32 si possible
+- I2C pour le LCD à shilder/isoler/découpler
+- Connecteur 12V à corriger (mettre en bord de carte)
