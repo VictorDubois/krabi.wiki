@@ -37,6 +37,7 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 
 ### V2
 - Plus de servos (12 servos au lieu de 8)
+- Découpler les servos au plus proche (condensateur)
 - Coupure des servos via un transistor entre la masse du servo et la masse commune (principe validé sur les servos utilisés)
 - Plus de pompes à vide (4 au lieu de 2)
 - Refactoring du schéma
