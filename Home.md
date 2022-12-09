@@ -42,10 +42,10 @@ Welcome to the Krabi wiki!
 
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
-- [ ] Deuxième base roulante (@pixi)
+- [ ] Deuxième base roulante (WiP @pixi)
   - [ ] Support de codeurs
   - [ ] Bloc moteur
   - [ ] Plaque modulaire ?
 
 ### Elec 
-- [ ] Refaire la carte servo/actionneurs/écran (@Alexander?)
+- [ ] [Refaire la carte servo/actionneurs/écran](https://github.com/VictorDubois/krabi/wiki/Elec#v2) (WiP @Alexander)
