@@ -1,6 +1,6 @@
 # Modélisation
 
-[Modélisation dispo ici](https://cad.onshape.com/documents?column=modifiedAt&nodeId=60fce197461164e9dad5979f&resourceType=folder&sortOrder=desc)
+[Modélisation de la base actuelle disponible ici](https://cad.onshape.com/documents?column=modifiedAt&nodeId=60fce197461164e9dad5979f&resourceType=folder&sortOrder=desc)
 
 # Base roulante
 
@@ -21,6 +21,10 @@ Critères d'optimisation :
 - [Bille folle](http://ssl.rs-particuliers.com/WebCatalog/Bille_porteuse_ALWAYSE_19mm__tige-687635.aspx)
 - [Courroie](http://www.ebay.com/itm/252551495403?var=551458827928) [roue dentée 3mm](http://www.ebay.com/itm/182267071595) [roue dentée 6mm](http://www.ebay.com/itm/321861479793) (les liens sont morts, je crois que c'étaient des courroies GT2)
 - [Colliers pour l'axe moteur](http://ssl.rs-particuliers.com/WebCatalog/Collier_Huco__6mm__Une_piece-6918042.aspx)
+
+## État actuel
+En cours de modélisation
+![Krabos (1)](https://user-images.githubusercontent.com/17141830/218284534-cf4cf77e-402e-45b0-8a8f-f65b224ae8ac.PNG)
 
 ## Matériel envisagé pour la nouvelle
 ### Moteurs
