@@ -43,7 +43,7 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 - Refactoring du schéma
 - Format Arduino Mega au lieu du Arduino Uno
 - Compatibilité STM32 si possible
-- I2C pour le LCD à shilder/isoler/découpler
+- I2C pour le LCD à shielder/isoler/découpler
 - Connecteur 12V à corriger (mettre en bord de carte)
 - Corriger l'empreinte des zener
 - Ajouter de quoi contrôler un [bandeau de LEDs 12V WS2815](https://fr.aliexpress.com/item/33011160696.html?spm=a2g0o.order_list.order_list_main.5.43f95e5bdhAYLl&gatewayAdapt=glo2fra)
