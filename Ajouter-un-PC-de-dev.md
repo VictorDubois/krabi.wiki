@@ -13,7 +13,7 @@ git checkout 'la branche_de_votre_choix'
 git submodule update
 ```
 
-Si vous voulez faire de la simu en plus se mettre à jour sur le repo de simu:
+Si vous voulez faire de la simu en plus, se mettre à jour sur le repo de simu:
 ```console
 cd ~/Documents/Code/catkin_ws/src/eurobot2020_gazebo/
 git fetch
