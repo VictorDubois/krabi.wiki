@@ -3,6 +3,8 @@ Récupérer la VM: (me contacter). Tout y est déjà configuré !
 ![image](https://user-images.githubusercontent.com/17141830/196029116-e638dd5f-98b4-4506-9f47-9417c2dbc232.png)
 
 
+Une fois la VM installée, ajouter votre clé public comme décrit [ici](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh)
+
 Pour accéder au robot, il faut :
 - modifier le .bashrc pour indiquer l'IP du PC
 - ajouter le hostname du PC, dans le /etc/hosts du robot
