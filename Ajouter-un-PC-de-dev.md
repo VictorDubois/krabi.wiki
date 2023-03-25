@@ -8,6 +8,9 @@ Une fois la VM installée, ajouter votre clé publique comme décrit [ici](https
 Mettre les repos à jour: 
 ```console
 cd ~/Documents/Code/catkin_ws/src/krabi
+git fetch
+git checkout 'la branche_de_votre_choix'
+git submodule update
 ```
 
 Pour accéder au robot, il faut :
