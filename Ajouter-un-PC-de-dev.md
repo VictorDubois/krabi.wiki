@@ -3,7 +3,12 @@ Récupérer la VM: (me contacter). Tout y est déjà configuré !
 ![image](https://user-images.githubusercontent.com/17141830/196029116-e638dd5f-98b4-4506-9f47-9417c2dbc232.png)
 
 
-Une fois la VM installée, ajouter votre clé public comme décrit [ici](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh)
+Une fois la VM installée, ajouter votre clé publique comme décrit [ici](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh)
+
+Mettre les repos à jour: 
+```console
+cd ~/Documents/Code/catkin_ws/src/krabi
+```
 
 Pour accéder au robot, il faut :
 - modifier le .bashrc pour indiquer l'IP du PC
