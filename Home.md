@@ -40,6 +40,14 @@ Welcome to the Krabi wiki!
 - [X] Limiter la vitesse linéaire avant la vitesse angulaire
 - [X] Limiter l'accélération linéaire avant l'accélération angulaire
 
+- [ ] Check la loc à vitesse angulaire plus faible, pour voir si on arrête d'overshoot
+- [ ] Faire un log aux points cardinaux (0, 90°, 180°, etc)
+#### Arrêter de se cogner
+- [ ] Refaire le graph
+- [ ] Implémenter un pansement
+- [ ] Réactiver la prise en compte neuronale des obstacles
+- [ ] Implémenter une méthode des potentiels (ou autre planif de trajectoire)
+
 ### Méca 
 - [ ] Actionneur basique (déplacer un gateau)
 - [ ] Deuxième base roulante (WiP @pixi)
