@@ -13,6 +13,13 @@ git checkout 'la branche_de_votre_choix'
 git submodule update
 ```
 
+Si vous voulez faire de la simu en plus se mettre à jour sur le repo de simu:
+```console
+cd ~/Documents/Code/catkin_ws/src/eurobot2020_gazebo/
+git fetch
+git checkout 'la branche_de_votre_choix'
+```
+
 Pour accéder au robot, il faut :
 - modifier le .bashrc pour indiquer l'IP du PC
 - ajouter le hostname du PC, dans le /etc/hosts du robot
