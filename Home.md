@@ -5,7 +5,7 @@ Welcome to the Krabi wiki!
 ## Long terme
 - [x] Capteur de vide 
 - [x] Orientation plus punchy 
-- [ ] Augmenter la vitesse 
+- [X] Augmenter la vitesse 
 - [ ] Modélisation du bras 
 - [x] Loc lidar 
   - [ ] Résoudre le bug de symétrie centrale
@@ -25,7 +25,7 @@ Welcome to the Krabi wiki!
 - [x] Zygler-Nichols en lin/rot 
   - [x] Vérifier stabilité 
   - [x] Checker la réponse à des ordres de main_strat 
-- [ ] Fiabiliser déplacement 
+- [X] Fiabiliser déplacement 
 - [x] Odom_lighter 
    - X, Y, Rz, Vx, Wz, header 
    - current_left, current_right => à part ? 
@@ -36,20 +36,20 @@ Welcome to the Krabi wiki!
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
 - [x] Rotation 90° terrain 
 - [x] position de départ unifié (un seul fichier de conf)
-- [ ] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets à tester)
+- [X] Vrai distances pour les obstacles fixes, rapprocher les obstacles dynamiques (dev, offsets à tester)
 - [X] Limiter la vitesse linéaire avant la vitesse angulaire
 - [X] Limiter l'accélération linéaire avant l'accélération angulaire
 
 - [ ] Check la loc à vitesse angulaire plus faible, pour voir si on arrête d'overshoot
 - [ ] Faire un log aux points cardinaux (0, 90°, 180°, etc)
 #### Arrêter de se cogner
-- [ ] Refaire le graph
+- [X] Refaire le graph
 - [ ] Implémenter un pansement
 - [ ] Réactiver la prise en compte neuronale des obstacles
 - [ ] Implémenter une méthode des potentiels (ou autre planif de trajectoire)
 
 ### Méca 
-- [ ] Actionneur basique (déplacer un gateau)
+- [X] Actionneur basique (déplacer un gateau)
 - [ ] Deuxième base roulante (WiP @pixi)
   - [ ] Support de codeurs
   - [ ] Bloc moteur
