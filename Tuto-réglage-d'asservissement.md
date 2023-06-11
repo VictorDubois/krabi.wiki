@@ -5,6 +5,7 @@ Todo : ajouter des vidéos
 Régler un asservissement PID, c'est pas toujours évident la première fois. Il existe une technique assez simple pour arriver rapidement à un pré-réglage : Ziegler Nichols. Idéalement, il faut fine-tuner après, mais c'est déjà pas mal. La [page wikipedia](https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Ziegler-Nichols) est très bien, mais pas forcément très explicite, donc voici un tuto pas à pas.
 
 ## Pré-requis
+- Savoir ce qu'est un PID
 - Avoir un code PID fonctionnel, sur lequel on peut régler les coefficient proportionnel (Kp), intégral (Ki) et dérivé (Kd)
 - Avoir un moyen de récupérer un graph de la donnée à asservir en fonction du temps (avec des unités !)
 - Avoir un truc à asservir. Pour moi c'est mon robot, dont je dois asservir la vitesse angulaire
