@@ -42,5 +42,5 @@ C'est pas encore parfait, ça oscille un peu trop. Mais il m'a suffit de peaufin
 
 ![Screenshot from 2022-11-20 23-28-48](https://github.com/VictorDubois/krabi/assets/17141830/6d23431e-cbb8-4095-ac18-bd0f33aacb07)
 
-
+(note : le décalage entre les deux courbes est notamment dû à la latence de comm' entre ma raspi et mon STM32 : cmd_vel est pré communication, et l'odom est après un cycle complet)
 
