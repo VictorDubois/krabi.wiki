@@ -17,6 +17,10 @@ Communication : grâce à [rosserial STM32](https://github.com/yoneken/rosserial
 
 État : V2, fiable, une seule reprise : une pull (down?) sur "brake", pour éviter que le robot ne se déplace si le microcontrôleur n'est pas bien initialisé/alimenté.
 
+Plan pour une nouvelle version (pour le deuxième robot, et peut être les PMI) : 
+- Kicad
+- Passer sur une Nucléo 32 pins, par ex https://www.st.com/en/evaluation-tools/nucleo-g431kb.html 
+
 ## [Carte actionneurs/divers](https://github.com/VictorDubois/Actuators-board)
 Contrôle:
 - des servomoteurs (avec DC/DC)
