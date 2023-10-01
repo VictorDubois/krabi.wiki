@@ -51,3 +51,11 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 - Connecteur 12V à corriger (mettre en bord de carte)
 - Corriger l'empreinte des zener
 - Ajouter de quoi contrôler un [bandeau de LEDs 12V WS2815](https://fr.aliexpress.com/item/33011160696.html?spm=a2g0o.order_list.order_list_main.5.43f95e5bdhAYLl&gatewayAdapt=glo2fra)
+
+### 2024 en tant qu'évolution mineure
+- Coupure des servos via un transistor entre la masse du servo et la masse commune (principe validé sur les servos utilisés)
+- Ajout de 2 drivers de stepper
+- Connecteur 12V à corriger (mettre en bord de carte)
+- Ajouter de quoi contrôler un [bandeau de LEDs 12V WS2815](https://fr.aliexpress.com/item/33011160696.html?spm=a2g0o.order_list.order_list_main.5.43f95e5bdhAYLl&gatewayAdapt=glo2fra)
+- Corriger l'empreinte des zener (si je retrouve ce que ça veut dire)
+- Format Arduino Mega au lieu du Arduino Uno
