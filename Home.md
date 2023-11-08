@@ -3,13 +3,14 @@ Welcome to the Krabi wiki!
 # Todo list
 
 ## Long terme
+- [ ] Passer à ROS2
 - [x] Capteur de vide 
 - [x] Orientation plus punchy 
 - [X] Augmenter la vitesse 
 - [ ] Modélisation du bras 
 - [x] Loc lidar 
-  - [ ] Résoudre le bug de symétrie centrale
-- [ ] [EKF for localisation](http://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
+  - [x] Résoudre le bug de symétrie centrale
+- [x] [EKF for localisation](http://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
 - [ ] IMU ?
 - [ ] Refaire PCB servo [WIP] 
 - [ ] 3D du robot 
@@ -31,6 +32,7 @@ Welcome to the Krabi wiki!
    - current_left, current_right => à part ? 
 - [x] Debug encoder read 
 - [x] Really debug encoder read 
+- [ ] Augmenter la vitesse linéaire
 
 ### Code 
 - [x] Debug simulation (gazebo sends odom instead of krabby/odom) 
