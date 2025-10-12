@@ -1,3 +1,10 @@
+# ROS2
+Suivre les instructions du [readme](https://github.com/VictorDubois/krabi/blob/main/README.md), et de [la simulation, qui explique aussi comment installer ROS](https://github.com/VictorDubois/krabby_description)
+
+sudo apt install ros-humble-gazebo-ros-pkgs
+
+# ROS1 
+
 Récupérer la VM: (me contacter). Tout y est déjà configuré !
 
 ![image](https://user-images.githubusercontent.com/17141830/196029116-e638dd5f-98b4-4506-9f47-9417c2dbc232.png)
@@ -24,10 +31,3 @@ Pour accéder au robot, il faut :
 - modifier le .bashrc pour indiquer l'IP du PC
 - ajouter le hostname du PC, dans le /etc/hosts du robot
 - rebooter le robot (?)
-
-
-
-
-
-# ROS2
-sudo apt install ros-humble-gazebo-ros-pkgs
