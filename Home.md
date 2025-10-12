@@ -3,7 +3,7 @@ Welcome to the Krabi wiki!
 # Todo list
 
 ## Long terme
-- [ ] Passer à ROS2
+- [x] Passer à ROS2
 - [x] Capteur de vide 
 - [x] Orientation plus punchy 
 - [X] Augmenter la vitesse 
@@ -12,8 +12,8 @@ Welcome to the Krabi wiki!
   - [x] Résoudre le bug de symétrie centrale
 - [x] [EKF for localisation](http://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
 - [ ] IMU ?
-- [ ] Refaire PCB servo [WIP] 
-- [ ] 3D du robot 
+- [x] Refaire PCB servo
+- [x] 3D du robot 
 - [ ] Image jetson https://github.com/jetsonhacks/installROS 
 - [ ] Détection d'Aruco par le robot 
 - [ ] Prise en compte des autres robots dans la strat dijkstra
@@ -52,10 +52,10 @@ Welcome to the Krabi wiki!
 
 ### Méca 
 - [X] Actionneur basique (déplacer un gateau)
-- [ ] Deuxième base roulante (WiP @pixi)
-  - [ ] Support de codeurs
-  - [ ] Bloc moteur
-  - [ ] Plaque modulaire ?
+- [x] Deuxième base roulante (WiP @pixi)
+  - [x] Support de codeurs
+  - [x] Bloc moteur
+  - [x] Plaque modulaire ?
 
 ### Elec 
-- [ ] [Refaire la carte servo/actionneurs/écran](https://github.com/VictorDubois/krabi/wiki/Elec#v2) (WiP @Alexander)
+- [x] [Refaire la carte servo/actionneurs/écran](https://github.com/VictorDubois/krabi/wiki/Elec#v2)
