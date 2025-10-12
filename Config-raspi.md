@@ -39,3 +39,8 @@ ExecStart=/usr/sbin/ip link set can0 up type can bitrate 500000
 WantedBy=multi-user.target
 ```
 
+# Startup Scripts
+Install scripts from this repo: https://github.com/VictorDubois/krabi-startscripts
+
+Todo: commit systemd services
+
