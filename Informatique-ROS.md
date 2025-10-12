@@ -5,7 +5,7 @@
 Ce sont les noeuds C++ fait maison, qui tournent sur la Raspberry Pi.
 
 ## [main-strategy](https://github.com/VictorDubois/main-strategy)
-C'est est le maître du déplacement : il récupère toutes les informations haut niveau (où est le robot, où il faut aller, quel obstacle il faut éviter, dans quel mode de pilotage on doit être), et sort une commande de vitesse pour la carte moteur.
+C'est le maître du déplacement : il récupère toutes les informations haut niveau (où est le robot, où il faut aller, quel obstacle il faut éviter, dans quel mode de pilotage on doit être), et sort une commande de vitesse pour la carte moteur.
 ![image](https://user-images.githubusercontent.com/17141830/200116499-d50a322b-318d-457e-b238-26a08dddc8d2.png)
 
 ## [goal-strategy](https://github.com/VictorDubois/goal_strategy)
