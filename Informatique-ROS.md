@@ -25,6 +25,19 @@ Se charge d'analyser/pré-traîter les obstacles (lidar, aruco envoyés par le m
 ## Les microcontrôleurs
 Un pour l'Arduino des actionneurs, et un pour le STM32
 
+### ROS 2
+La raspberry communique en CAN avec les microcontrôleurs. Côté Raspi, c'est géré par [krabi-can-broker](https://github.com/VictorDubois/krabi-can-broker)
+
+### Krabi V1
+La raspberry communique en Uart over USB avec les microcontrôleurs. Côté Raspi, c'est géré par :
+- ROS1: [rosserial](https://wiki.ros.org/rosserial) (protocol générique)
+- ROS2: protocol custom : [krabi_fast_serial_broker](https://github.com/VictorDubois/krabi_fast_serial_broker) (et anciennement [krabi_python_serial_broker](https://github.com/VictorDubois/krabi_python_serial_broker))
+
 ## Le SLAM (localisation lidar)
+### ROS 2
+On a commencé les travaux avec [AMCL de NAV2](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
+
+### ROS 1
+On a fait des expérimentations avec un ICP venant de [IRIS_LAMA](https://github.com/iris-ua/iris_lama), et un filtre de Kalman venant de [Robot Localization](https://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
 
 ## Le detecteur Aruco (camera)
