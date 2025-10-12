@@ -25,7 +25,7 @@ Se charge d'analyser/pré-traîter les obstacles (lidar, aruco envoyés par le m
 ## Les microcontrôleurs
 Un pour l'Arduino des actionneurs, et un pour le STM32
 
-### ROS 2
+### Krabi V2
 La raspberry communique en CAN avec les microcontrôleurs. Côté Raspi, c'est géré par [krabi-can-broker](https://github.com/VictorDubois/krabi-can-broker)
 
 ### Krabi V1
