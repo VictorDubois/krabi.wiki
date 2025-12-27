@@ -1,6 +1,6 @@
-# Modélisation
+# Modélisation (V1)
 
-[Modélisation de la base actuelle disponible ici](https://cad.onshape.com/documents?column=modifiedAt&nodeId=60fce197461164e9dad5979f&resourceType=folder&sortOrder=desc)
+[Modélisation de la base V1 disponible ici](https://cad.onshape.com/documents?column=modifiedAt&nodeId=60fce197461164e9dad5979f&resourceType=folder&sortOrder=desc)
 
 # Base roulante
 
@@ -12,7 +12,7 @@ Critères d'optimisation :
 - Plus les roues sont écartées, mieux c'est (surtout les roues codeuses)
 - Plus la base roulante est compacte, mieux c'est. Ça permet d'optimiser le reste au règlement de l'année.
 
-## Matériel de l'ancienne
+## Matériel de l'ancienne (V1)
 - [Roue pour codeur](http://www.robotshop.com/eu/fr/roue-aluminium-68mm.html)
 - [Moyeu](http://www.robotshop.com/eu/fr/moyeu-aluminium-6mm.html)
 - [Roue de propulsion](http://www.robotshop.com/eu/fr/rb-ban-91-roue-orange.html) [fabricant](https://banebots.com/wheels/t40-wheels-hubs/)
@@ -22,11 +22,11 @@ Critères d'optimisation :
 - [Courroie](http://www.ebay.com/itm/252551495403?var=551458827928) [roue dentée 3mm](http://www.ebay.com/itm/182267071595) [roue dentée 6mm](http://www.ebay.com/itm/321861479793) (les liens sont morts, je crois que c'étaient des courroies GT2)
 - [Colliers pour l'axe moteur](http://ssl.rs-particuliers.com/WebCatalog/Collier_Huco__6mm__Une_piece-6918042.aspx)
 
-## État actuel
+## État actuel (2023)
 En cours de modélisation
 ![Krabos (1)](https://user-images.githubusercontent.com/17141830/218284534-cf4cf77e-402e-45b0-8a8f-f65b224ae8ac.PNG)
 
-## Matériel envisagé pour la nouvelle
+## Matériel envisagé pour la nouvelle (V2)
 ### Moteurs
 On a des Maxon 18V 20W (RE25 je pense)
 
