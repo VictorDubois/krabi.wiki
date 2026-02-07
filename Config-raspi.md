@@ -39,6 +39,19 @@ ExecStart=/usr/sbin/ip link set can0 up type can bitrate 500000
 WantedBy=multi-user.target
 ```
 
+# Install ROS2
+https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html
+sudo apt install ros-jazzy-diagnostic-updater libudev-dev libboost-dev
+
+# Build Krabi
+
+mkdir -p ~/krabi_ws/src
+cd ~/krabi_ws/src
+git clone git@github.com:VictorDubois/krabi.git --recursive
+cd ~/krabi_ws
+colcon build --symlink-install  --parallel-workers  2 
+(limit for lack of RAM on raspi)
+
 # Startup Scripts
 Install scripts from this repo: https://github.com/VictorDubois/krabi-startscripts
 
