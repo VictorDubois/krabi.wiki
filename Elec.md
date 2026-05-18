@@ -15,7 +15,10 @@
 Le robot comporte deux carte elec maison.
 
 ## [Carte de contrôle moteur](https://github.com/VictorDubois/MotorBoard)
-Contrôle deux moteurs DC, avec lecture du courant, et opto-isolation. Compatible Arduino Leonardo, Arduino Mega, et STM32F303RE
+
+<details>
+<summary> Anciennes versions </summary>
+Contrôle deux moteurs DC, avec lecture du courant, et opto-isolation.Compatible Arduino Leonardo, Arduino Mega, et STM32F303RE
 
 Réalisée sur Eagle PCB.
 
@@ -27,6 +30,14 @@ Communication : grâce à [rosserial STM32](https://github.com/yoneken/rosserial
 Plan pour une nouvelle version (pour le deuxième robot, et peut être les PMI) : 
 - Kicad
 - Passer sur une Nucléo 32 pins, par ex https://www.st.com/en/evaluation-tools/nucleo-g431kb.html 
+</details>
+
+Contrôle de deux moteurs, initialement DC (via LMD18200), maintenant brushless (M2006/C610).
+L'asservissement se base sur le retour des roues codeuses.
+
+Pilotée par un [STM32 Nucléo 32 pins](https://www.st.com/en/evaluation-tools/nucleo-g431kb.html)
+
+[Code dispo ici](https://github.com/VictorDubois/Motor-board-STM32-CAN)
 
 ## [Carte actionneurs/divers](https://github.com/VictorDubois/Actuators-board)
 Contrôle:
@@ -34,6 +45,9 @@ Contrôle:
 - 4 transistors de puissance (pour l'instant utilisés pour des pompes à vide/électrovannes)
 - deux capteurs de pression différentiels
 - un LCD via I2C
+
+<details>
+<summary> Évolutions intermédiaires </summary>
 
 Réalisée avec KiCad 6
 
@@ -67,8 +81,21 @@ Communication : grâce à [rosserial](http://wiki.ros.org/rosserial), la carte e
 - Corriger l'empreinte des zener (si je retrouve ce que ça veut dire)
 - Format Arduino Mega au lieu du Arduino Uno
 
+</details>
+
 ## 2025
 Reprise des modifications 2024, mais plus ambitieux :
 - ESP32 intégré à la carte (plus d'arduino)
 - Passage sur bus CAN (l'USB ne sert plus qu'à flasher le microcontrôleur)
-- 
+- Intégration au main BUS (CAN + 12V logique + 12V puissance + 24V puissance)
+- LEDs
+- AX12
+- 2 drivers de steppers
+- Coupure des servos via un transistor entre la masse du servo et la masse commune
+- IMU
+
+## 2026
+Modification mineure par rapport à 2025 :
+- Corrections de bugs
+- Compatibilité au choix 12V/24V de l'alimentation des servos, des steppers, des transistors
+- Ajout d'un bouton reset, et d'un connecteur boot/reset

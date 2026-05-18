@@ -1,5 +1,10 @@
 Welcome to the Krabi wiki!
 
+
+
+<details>
+<summary>Ancienne todo-list (obsolete)</summary>
+
 # Todo list
 
 ## Long terme
@@ -59,3 +64,5 @@ Welcome to the Krabi wiki!
 
 ### Elec 
 - [x] [Refaire la carte servo/actionneurs/écran](https://github.com/VictorDubois/krabi/wiki/Elec#v2)
+
+</details>
