@@ -26,7 +26,9 @@ Se charge d'analyser/pré-traîter les obstacles (lidar, aruco envoyés par le m
 Un pour l'Arduino des actionneurs, et un pour le STM32
 
 ### Krabi V2
-La raspberry communique en CAN avec les microcontrôleurs. Côté Raspi, c'est géré par [krabi-can-broker](https://github.com/VictorDubois/krabi-can-broker)
+La raspberry communique en CAN avec les microcontrôleurs.
+
+Chaque module qui communique sur le CAN ([krabi-can-broker](https://github.com/VictorDubois/krabi-can-broker) côté Raspi, mais aussi [la carte moteur](https://github.com/VictorDubois/Motor-board-STM32-CAN) et [la carte actionneurs](https://github.com/VictorDubois/ActuatorBoardCode)) inclus [la définition des messages](https://github.com/VictorDubois/CanStruct) en tant que submodule.
 
 ### Krabi V1
 La raspberry communique en Uart over USB avec les microcontrôleurs. Côté Raspi, c'est géré par :
