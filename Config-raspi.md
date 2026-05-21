@@ -1,6 +1,7 @@
 # Install ROS2
 https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html
-sudo apt install ros-jazzy-diagnostic-updater libudev-dev libboost-dev
+
+`sudo apt install ros-jazzy-diagnostic-updater libudev-dev libboost-dev`
 
 # Build Krabi
 
