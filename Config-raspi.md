@@ -4,12 +4,14 @@ sudo apt install ros-jazzy-diagnostic-updater libudev-dev libboost-dev
 
 # Build Krabi
 
+```
 mkdir -p ~/krabi_ws/src
 cd ~/krabi_ws/src
 git clone git@github.com:VictorDubois/krabi.git --recursive
 cd ~/krabi_ws
 colcon build --symlink-install  --parallel-workers  2 
-(limit for lack of RAM on raspi)
+```
+(limit for lack of RAM on raspi4 2Go, not as needed on raspi5 4Go)
 
 # Startup Scripts
 Install scripts from this repo: https://github.com/VictorDubois/krabi-startscripts
