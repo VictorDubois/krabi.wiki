@@ -33,4 +33,39 @@ You should then have all of these tabs
 - MainView: 3D + video + some graphs + some states
 - Diag: the diagnostic messages (same as on the GUI)
 
+# PID tuning
 
+## Set krabi in hardware-only mode 
+So that the robot does not take decisions, just forwards messages to and from the hardware: lidar, motors, actuators
+
+- ssh to the robot
+- sudo systemctl stop krabi_color.service
+- ~/startScripts/start_ros_hardware_only.sh
+<img width="300" height="250" alt="Capture d’écran du 2026-05-31 17-15-30" src="https://github.com/user-attachments/assets/a1968bff-a8d0-485c-9fe6-1ace58f6b43e" />
+
+## FoxGlove
+- Open FoxGlove on the "Motors" tab ("MotorsAngular for the angular PID)
+
+<img width="1529" height="975" alt="Capture d’écran du 2026-05-31 17-16-29" src="https://github.com/user-attachments/assets/429ed05a-b35b-4496-b879-91dd93ecb51d" />
+
+- Click on "param" to set the current limit (unit: Ampères)
+- Click on "CMD" to sent the correct mode
+- Click on the left "STOP" to send a 0m/s command
+- Click on "disable" to disable the motors
+- Click on "Publish" (bottom right) to set the default PID values
+- Remove the Bouton d'Arrêt d'Urgence (B.A.U.)
+- (leave your hand near the BAU!) Click on "enable" => the robot should not move, and even refuse to move if you push it a bit
+
+Then, if the environnement is free, and still ready to stop the robot
+- set an appropriate value in the "GO" window: linear/x is in m/s (angular/z is in rad/s)
+- (leave your hand near the BAU!) click on "GO" to send the command (then either click on the top-left "STOP", or press the emergency sotp button)
+- The reaction of the robot will be plotted in the bottom-left window
+
+You can modify the PID values in the motors_pid_set window, and restart
+
+You can use either [this tutorial](https://tlk-energy.de/blog-en/practical-pid-tuning-guide), or (more advanced) [this tutorial](https://github.com/VictorDubois/krabi/wiki/Tuto-r%C3%A9glage-d'asservissement)
+
+## Teleop
+To then test, or just to replace the robot near the center of the table, you can use the "Teleop" table in FoxGlove
+
+<img width="400" height="300" alt="Capture d’écran du 2026-05-31 17-16-44" src="https://github.com/user-attachments/assets/becd58f3-8107-49de-83af-fc1c8cd55c4e" />
