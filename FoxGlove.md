@@ -61,6 +61,8 @@ Then, if the environnement is free, and still ready to stop the robot
 - (leave your hand near the BAU!) click on "GO" to send the command (then either click on the top-left "STOP", or press the emergency sotp button)
 - The reaction of the robot will be plotted in the bottom-left window
 
+<img width="600" height="450" alt="Capture d’écran du 2026-05-31 16-43-50" src="https://github.com/user-attachments/assets/dfa62f74-5971-4ed0-bced-7ea64b54dbba" />
+
 You can modify the PID values in the motors_pid_set window, and restart
 
 You can use either [this tutorial](https://tlk-energy.de/blog-en/practical-pid-tuning-guide), or (more advanced) [this tutorial](https://github.com/VictorDubois/krabi/wiki/Tuto-r%C3%A9glage-d'asservissement)
