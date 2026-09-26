@@ -55,15 +55,19 @@ Il faut checker le premier octet.
 ax12_read correspond aux IDs entre [AX12_R1 et AX12_R6](https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h#L27)
 30 à 35 => 01E à 23
 
+```
 candump can0 | grep "can0  01E" (pour AX12_R1)
 candump can0 | grep "can0  01F" (pour AX12_R2)
 candump can0 | grep "can0  02" (pour 020 à 023)
+```
 
 => aucun message !
 
 Donc en fait, le message n'est jamais envoyé ?
 Effectivement, /krabi_ns/ax12_1_info ne passe jamais sur Foxglove
 <img width="824" height="587" alt="image" src="https://github.com/user-attachments/assets/0a5690a9-688c-41e0-b23e-0a17bcb43955" />
+
+L'envoi est désactivé côté ESP32
 
 <img width="865" height="384" alt="image" src="https://github.com/user-attachments/assets/6dab0099-750f-49d9-9d61-c9f9cb6b669b" />
 Je me suis en fait trompé de sens de l'égalité ^^"
