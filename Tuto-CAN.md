@@ -98,6 +98,7 @@ candump can0 | grep 03C
 ```
 
 int16_t battery_power_mV; // 2 bytes => 00 00 => 0mV
+
 int16_t battery_elec_mV;  // 2 bytes => 2F 20 => 12064mV => 12.06V
 
 <img width="663" height="116" alt="image" src="https://github.com/user-attachments/assets/9fbee5fa-6852-46fa-9cc6-53297d2a387e" />
