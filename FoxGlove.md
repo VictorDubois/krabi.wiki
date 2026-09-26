@@ -51,6 +51,7 @@ So that the robot does not take decisions, just forwards messages to and from th
 
 <img width="1529" height="975" alt="Capture d’écran du 2026-05-31 17-16-29" src="https://github.com/user-attachments/assets/429ed05a-b35b-4496-b879-91dd93ecb51d" />
 
+- Push the Bouton d'Arrêt d'Urgence (B.A.U.)
 - Click on "param" to set the current limit (unit: Ampères)
 - Click on "CMD" to sent the correct mode
 - Click on the left "STOP" (white button) to send a 0m/s command
