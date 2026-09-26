@@ -26,6 +26,9 @@ Then on "+ Add", "Import personnal layout", and select your file
 
 <img width="300" height="200" alt="Capture d’écran du 2026-06-02 13-57-44" src="https://github.com/user-attachments/assets/ef52a393-b31e-4acf-84fa-b72915b2ba4e" />
 
+If needed, reconnect using the previous session and select the layout using the menu at the top right.
+<img width="348" height="459" alt="layout_foxglove" src="https://github.com/user-attachments/assets/4cceb68e-67bf-40c5-9dc8-4e55f731b245" />
+
 You should then have all of these tabs
 
 <img width="1485" height="193" alt="image" src="https://github.com/user-attachments/assets/028ec072-ce10-46d4-9c83-b931f4794f33" />
