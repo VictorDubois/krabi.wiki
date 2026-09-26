@@ -46,6 +46,9 @@ La deuxième colonne, c'est l'identifiant CAN (en hexa !). On peut retrouver les
 https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h
 
 
+
+# Debugger "AX12 error" 
+
 Exemple : là j'ai le message de diagnostique actuators_broker: AX12 errors qui s'affiche.
 Il se déclenche quand ax12_read.hardwareErrorStatus != 0
 
@@ -75,3 +78,28 @@ Je me suis en fait trompé de sens de l'égalité ^^"
 Je vérifiais s'il y avait une erreur dans le passé, au lieu de vérifier si le timeout de l'erreur est dans le futur (et donc que l'erreur est toujours d'actualité)
 
 Fixé dans https://github.com/VictorDubois/krabi/commit/cc2f958bc3c08a2fc9d71c6109aa547273ea7d36
+
+
+# Mesurer la tension de la batterie
+
+Je suis en train de recompiler, le broker n'est pas utilisable => je vais lire la tension batterie à la main
+
+[La tension de la batterie se lit en millivolts ici](https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h#L152)
+
+Le message est [AnalogSensors](https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h#L61C1-L62C1) : 60 (décimal) = 3C (hexa)
+
+```
+candump can0 | grep 03C
+
+  can0  03C   [8]  00 00 2F 20 00 00 00 00
+  can0  03C   [8]  00 00 2F 20 00 00 00 00
+  can0  03C   [8]  00 00 2F 20 00 00 00 00
+[...]
+```
+
+int16_t battery_power_mV; // 2 bytes => 00 00 => 0mV
+int16_t battery_elec_mV;  // 2 bytes => 2F 20 => 12064mV => 12.06V
+
+<img width="663" height="116" alt="image" src="https://github.com/user-attachments/assets/9fbee5fa-6852-46fa-9cc6-53297d2a387e" />
+
+Ça va, j'ai encore de la marge :)
