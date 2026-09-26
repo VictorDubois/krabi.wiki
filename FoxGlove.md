@@ -53,7 +53,7 @@ So that the robot does not take decisions, just forwards messages to and from th
 
 - Click on "param" to set the current limit (unit: Ampères)
 - Click on "CMD" to sent the correct mode
-- Click on the left "STOP" to send a 0m/s command
+- Click on the left "STOP" (white button) to send a 0m/s command
 - Click on "disable" to disable the motors
 - Click on "Publish" (bottom right) to set the default PID values
 - Remove the Bouton d'Arrêt d'Urgence (B.A.U.)
