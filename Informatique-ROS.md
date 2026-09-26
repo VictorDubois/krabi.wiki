@@ -44,3 +44,22 @@ On a commencé les travaux avec [AMCL de NAV2](https://docs.nav2.org/configurati
 On a fait des expérimentations avec un ICP venant de [IRIS_LAMA](https://github.com/iris-ua/iris_lama), et un filtre de Kalman venant de [Robot Localization](https://docs.ros.org/en/noetic/api/robot_localization/html/index.html)
 
 ## Le detecteur Aruco (camera)
+
+
+
+
+# Trucs et Astuces
+
+Alerte, j'ai une erreur ultra cheloux, Google ne donne rien, alors que j'étais juste en train de rebuild (par exemple après une mise à jour)
+
+Genre :
+
+<img width="1866" height="355" alt="image" src="https://github.com/user-attachments/assets/8312579e-5ccf-4c48-9f2e-9e4922d45e2d" />
+
+ou 
+
+<img width="1866" height="355" alt="image" src="https://github.com/user-attachments/assets/ba31c9f8-ff39-4147-a6a4-ad29738be651" />
+
+Pas de panique, en général, il suffit de supprimer ~/krabi_ws/build et ~/krabi_ws/install (faire un back-up quand même, au cas où !), et de rebuilder.
+
+Attention : krabuild va chercher ~/krabi_ws/install/setup.sh => ce n'est pas nécessaire quand on a tout supprimé, vu qu'il n'y a rien à charger ici de toute manière. Deux possibilités : faire le reste de krabuild à la main, on réutiliser le install/setup.sh du backup
