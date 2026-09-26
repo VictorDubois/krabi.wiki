@@ -71,4 +71,7 @@ L'envoi est désactivé côté ESP32
 
 <img width="865" height="384" alt="image" src="https://github.com/user-attachments/assets/6dab0099-750f-49d9-9d61-c9f9cb6b669b" />
 Je me suis en fait trompé de sens de l'égalité ^^"
+
 Je vérifiais s'il y avait une erreur dans le passé, au lieu de vérifier si le timeout de l'erreur est dans le futur (et donc que l'erreur est toujours d'actualité)
+
+Fixé dans https://github.com/VictorDubois/krabi/commit/cc2f958bc3c08a2fc9d71c6109aa547273ea7d36
