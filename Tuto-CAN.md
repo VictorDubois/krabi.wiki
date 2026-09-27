@@ -121,3 +121,5 @@ Si on veut envoyer 1A sur chacun des moteurs, ça donne :
 
 Ça donne donc :
 `cansend can0 200#0334033400000000`
+
+(Bon, j'écris ce paragraphe depuis chez moi, je n'ai pas testé, à prendre avec des pincettes :p)
