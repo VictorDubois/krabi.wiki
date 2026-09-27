@@ -108,3 +108,16 @@ int16_t battery_elec_mV;  // 2 bytes => 2F 20 => 12064mV => 12.06V
 # Injecter des données
 
 cansend can0 <can_id>#{data}
+
+
+Exemple, pour injecter directement des commandes aux moteurs C610 :
+
+[can_id 0x200 = 512](https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h#L68C9-L68C29)
+
+[Structure](https://github.com/VictorDubois/CanStruct/blob/main/can_structs.h#L305)
+
+Si on veut envoyer 1A sur chacun des moteurs, ça donne :
+16384/20 = 820 => 0x334
+
+Ça donne donc :
+`cansend can0 200#0334033400000000`
