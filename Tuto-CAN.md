@@ -104,3 +104,7 @@ int16_t battery_elec_mV;  // 2 bytes => 2F 20 => 12064mV => 12.06V
 <img width="663" height="116" alt="image" src="https://github.com/user-attachments/assets/9fbee5fa-6852-46fa-9cc6-53297d2a387e" />
 
 Ça va, j'ai encore de la marge :)
+
+# Injecter des données
+
+cansend can0 <can_id>#{data}
