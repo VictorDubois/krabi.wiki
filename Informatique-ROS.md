@@ -50,6 +50,8 @@ On a fait des expérimentations avec un ICP venant de [IRIS_LAMA](https://github
 
 # Trucs et Astuces
 
+## Panic !
+
 Alerte, j'ai une erreur ultra cheloux, Google ne donne rien, alors que j'étais juste en train de rebuild (par exemple après une mise à jour)
 
 Genre :
@@ -63,3 +65,15 @@ ou
 Pas de panique, en général, il suffit de supprimer ~/krabi_ws/build et ~/krabi_ws/install (faire un back-up quand même, au cas où !), et de rebuilder.
 
 Attention : krabuild va chercher ~/krabi_ws/install/setup.sh => ce n'est pas nécessaire quand on a tout supprimé, vu qu'il n'y a rien à charger ici de toute manière. Deux possibilités : faire le reste de krabuild à la main, on réutiliser le install/setup.sh du backup
+
+## Debug
+
+En cas de segfault, le plus simple est de lancer le node qui crash avec gdb. Et les executables des nodes, dans ROS, sont placés dans install/nom_du_node/lib/nom_du_node. Et le dossier install est voisin du dossier src, à la racine du workspace
+
+Exemple, pour goal_strategy:
+`gdb krabi_ws/install/goal_strategy/lib/goal_strategy/goal_strategy_node`
+
+Ensuite, pour lancer : `run`
+Et si ça crash, pour afficher la call stack : `bt` (= backtrace)
+
+Pour attacher un debugger, c'est un peu plus compliqué (procédure à compléter, la prochaine fois que ça arrive)
