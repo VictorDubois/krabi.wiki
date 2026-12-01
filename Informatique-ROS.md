@@ -77,3 +77,10 @@ Ensuite, pour lancer : `run`
 Et si ça crash, pour afficher la call stack : `bt` (= backtrace)
 
 Pour attacher un debugger, c'est un peu plus compliqué (procédure à compléter, la prochaine fois que ça arrive)
+
+## Tests
+
+Pour lancer l'ensemble des tests : `krabuild && colcon test` (il faut être dans le dossier racine)
+Ou mieux : `krabiTest` (qui build, et skip certains packages externes dont les tests ne passent pas)
+
+Pour avoir plus de détails sur un test qui rate (ici main_strategy) : `krabuild && ctest --test-dir build/main_strategy --output-on-failure`
